@@ -39,5 +39,6 @@ public class AdditionOfTwo extends HttpServlet {
             throws ServletException, IOException {
 
         doGet(request, response);
+     // Test
     }
 }
