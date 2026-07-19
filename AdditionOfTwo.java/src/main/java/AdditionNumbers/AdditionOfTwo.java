@@ -33,13 +33,17 @@ public class AdditionOfTwo extends HttpServlet {
         pw.println("<h2>First Number : " + a + "</h2>");
         pw.println("<h2>Second Number : " + b + "</h2>");
         pw.println("<h2>Sum = " + sum + "</h2>");
+
+        // New line added for second commit
+        pw.println("<h3>GitHub Second Commit</h3>");
     }
 
     protected void doPost(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
 
         doGet(request, response);
-     // Test
-     // Test
+
+        // Test
+        // Test
     }
 }
